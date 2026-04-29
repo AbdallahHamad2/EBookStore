@@ -1,0 +1,44 @@
+brief description of the system:
+a bookstore system where people can buy books.
+ 
+- user can sign up/log in
+	-> Name
+	-> Email
+	-> Address (for shipping, can be multiple shipping addresses)
+	-> Password
+	-> Phone
+
+- after login a user can edit his profile (change shipping address, name, phone, etc)
+
+- There is a list of books available and a customer can choose any book and add it to the cart, the cart can have multiple
+books
+	-> Book details page: cover image, description, author, page count, language, publication date, ISBN
+	-> Stock quantity 
+
+- in cart and checkout
+	-> remove item from cart
+	-> edit quantity for an item
+	-> Coupon/Promo Code
+	-> Payment Integration (will just be a placeholder, will not be done)
+	-> cart should be saved, if you close the website and open it later, it should save what was on there (low priority)
+
+- a customer can search for any book he wants.
+
+- There is a categories for books 
+	-> Web Development → Frontend, Backend, Full Stack
+	-> CS Fundamentals → Algorithms, OS, Networks
+	-> Data → Data Science, ML, AI
+	-> Languages → C++, Python, JavaScript
+
+- after checkout, there should be an order tracking, pending -> confirmed -> shipped -> delivered
+
+- can add a filter by price, author, etc (low priority, if there's time)
+
+- Admin Panel
+	-> Admin can add new books.
+	-> Admin can edit/delete existing books
+	-> change the stock quantity of any available books (maybe automated)
+	-> tracks orders (can be automated as well)
+	-> maybe show low stock books (?)
+	-> manage coupons page (add coupons, delete coupons, edit coupons)
+

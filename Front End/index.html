@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ElMaktaba — Technical Bookstore</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">El<span>Maktaba</span></a>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#books">Books</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#" class="nav-cart"><span class="cart-icon">🛒</span> Cart (0)</a>
+    <a href="#" class="btn-login">Log In</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-text">
+    <span class="hero-label">Technical Bookstore</span>
+    <h1 class="hero-title">
+      Every great<br/>engineer<br/>reads <em>deeply.</em>
+    </h1>
+    <p class="hero-sub">Curated technical books for developers, engineers, and curious minds. From algorithms to system design — find the book that levels you up.</p>
+    <div class="hero-actions">
+      <a href="#books" class="btn-primary">Shop Now →</a>
+      <a href="#about" class="btn-secondary">Our Story &rsaquo;</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="book-stack">
+      <div class="book-card-mini">
+        <img class="book-thumb" src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" alt="Clean Code cover" />
+        <div class="mini-title">Clean Code</div>
+        <div class="mini-price">549 EGP</div>
+      </div>
+      <div class="book-card-mini">
+        <img class="book-thumb" src="https://covers.openlibrary.org/b/isbn/9780262033848-L.jpg" alt="Introduction to Algorithms cover" />
+        <div class="mini-title">Introduction to Algorithms</div>
+        <div class="mini-price">899 EGP</div>
+      </div>
+      <div class="book-card-mini">
+        <img class="book-thumb" src="https://covers.openlibrary.org/b/isbn/9781449373320-L.jpg" alt="Designing Data-Intensive Applications cover" />
+        <div class="mini-title">Designing Data-Intensive Apps</div>
+        <div class="mini-price">749 EGP</div>
+      </div>
+      <div class="book-card-mini">
+        <img class="book-thumb" src="https://covers.openlibrary.org/b/isbn/9780262510875-L.jpg" alt="SICP cover" />
+        <div class="mini-title">Structure & Interpretation</div>
+        <div class="mini-price">649 EGP</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+  <span class="section-label">Browse by Topic</span>
+  <h2 class="section-title">Find your field.</h2>
+  <div class="cat-grid">
+    <div class="cat-card">
+      <span class="cat-icon">🌐</span>
+      <div class="cat-name">Web Development</div>
+      <div class="cat-count">48 books</div>
+      <div class="cat-subs">
+        <span class="cat-sub-tag">Frontend</span>
+        <span class="cat-sub-tag">Backend</span>
+        <span class="cat-sub-tag">Full Stack</span>
+      </div>
+    </div>
+    <div class="cat-card">
+      <span class="cat-icon">⚙️</span>
+      <div class="cat-name">CS Fundamentals</div>
+      <div class="cat-count">35 books</div>
+      <div class="cat-subs">
+        <span class="cat-sub-tag">Algorithms</span>
+        <span class="cat-sub-tag">OS</span>
+        <span class="cat-sub-tag">Networks</span>
+      </div>
+    </div>
+    <div class="cat-card">
+      <span class="cat-icon">📊</span>
+      <div class="cat-name">Data & AI</div>
+      <div class="cat-count">42 books</div>
+      <div class="cat-subs">
+        <span class="cat-sub-tag">Data Science</span>
+        <span class="cat-sub-tag">ML</span>
+        <span class="cat-sub-tag">AI</span>
+      </div>
+    </div>
+    <div class="cat-card">
+      <span class="cat-icon">💻</span>
+      <div class="cat-name">Languages</div>
+      <div class="cat-count">56 books</div>
+      <div class="cat-subs">
+        <span class="cat-sub-tag">C++</span>
+        <span class="cat-sub-tag">Python</span>
+        <span class="cat-sub-tag">JavaScript</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED BOOKS -->
+<section class="featured" id="books">
+  <div class="featured-header">
+    <div>
+      <span class="section-label">Featured This Month</span>
+      <h2 class="section-title">Top picks for engineers.</h2>
+    </div>
+    <a href="#" class="see-all">Browse all books →</a>
+  </div>
+  <div class="books-grid">
+    <div class="book-card">
+      <div class="book-cover">
+        <img src="https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg" alt="The Pragmatic Programmer cover" />
+      </div>
+      <div class="book-info">
+        <div class="book-meta">
+          <span class="book-cat">CS Fundamentals</span>
+          <span class="book-stars">★★★★★</span>
+        </div>
+        <div class="book-name">The Pragmatic Programmer</div>
+        <div class="book-author">Andrew Hunt & David Thomas</div>
+        <div class="book-footer">
+          <span class="book-price">580 EGP</span>
+          <button class="btn-cart">+ Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cover">
+        <img src="https://covers.openlibrary.org/b/isbn/9781593276034-L.jpg" alt="Python Crash Course cover" />
+      </div>
+      <div class="book-info">
+        <div class="book-meta">
+          <span class="book-cat">Languages</span>
+          <span class="book-stars">★★★★☆</span>
+        </div>
+        <div class="book-name">Python Crash Course</div>
+        <div class="book-author">Eric Matthes</div>
+        <div class="book-footer">
+          <span class="book-price">420 EGP</span>
+          <button class="btn-cart">+ Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cover">
+        <img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" alt="Clean Code cover" />
+      </div>
+      <div class="book-info">
+        <div class="book-meta">
+          <span class="book-cat">CS Fundamentals</span>
+          <span class="book-stars">★★★★★</span>
+        </div>
+        <div class="book-name">Clean Code</div>
+        <div class="book-author">Robert C. Martin</div>
+        <div class="book-footer">
+          <span class="book-price">549 EGP</span>
+          <button class="btn-cart">+ Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cover">
+        <img src="https://covers.openlibrary.org/b/isbn/9781491924464-L.jpg" alt="You Don't Know JS cover" />
+      </div>
+      <div class="book-info">
+        <div class="book-meta">
+          <span class="book-cat">Languages</span>
+          <span class="book-stars">★★★★★</span>
+        </div>
+        <div class="book-name">You Don't Know JS</div>
+        <div class="book-author">Kyle Simpson</div>
+        <div class="book-footer">
+          <span class="book-price">380 EGP</span>
+          <button class="btn-cart">+ Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+  <span class="section-label">Why ElMaktaba</span>
+  <h2 class="section-title">Built for engineers,<br/>by engineers.</h2>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <div class="why-title">Curated Selection</div>
+      <p class="why-desc">Every book is hand-picked by senior engineers. No filler, no outdated editions — just the books that actually matter in your career.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <div class="why-title">Fast Delivery</div>
+      <p class="why-desc">Order tracking from day one. Your books ship within 24 hours and you'll always know exactly where they are.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <div class="why-title">Trusted Reviews</div>
+      <p class="why-desc">Real ratings from real developers. Our community keeps the reviews honest, so you buy with confidence every time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT + TEAM -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <span class="section-label">Our Story</span>
+      <h2 class="section-title">We believe in the power of a good book.</h2>
+      <p style="font-size:15px;color:var(--muted);line-height:1.85;font-weight:300;margin-top:16px;margin-bottom:16px;">
+        ElMaktaba started as a simple idea: technical books are hard to find, expensive, and the good ones are buried under noise. We set out to fix that — a curated store where every book earns its place.
+      </p>
+      <p style="font-size:15px;color:var(--muted);line-height:1.85;font-weight:300;">
+        We work directly with authors and publishers to bring you the most relevant titles in software engineering, data science, and computer science — at fair prices.
+      </p>
+      <div class="about-stats">
+        <div class="stat-box">
+          <div class="stat-num">180+</div>
+          <div class="stat-label">Books in catalog</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">12K+</div>
+          <div class="stat-label">Happy customers</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Average rating</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">24h</div>
+          <div class="stat-label">Shipping time</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-image">
+      <div class="about-image-inner">📚</div>
+    </div>
+  </div>
+
+  <span class="section-label">The Team</span>
+  <h2 class="section-title">People behind the shelf.</h2>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-avatar ta1">AH</div>
+      <div class="team-name">Abdallah Hamad</div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar ta2">MW</div>
+      <div class="team-name">Mazen Wafa</div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar ta3">MB</div>
+      <div class="team-name">Mohamed Bassem</div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar ta4">AR</div>
+      <div class="team-name">Ahmed Raafat</div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar ta5">KA</div>
+      <div class="team-name">Kareem Aldafrawy</div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar ta6">KK</div>
+      <div class="team-name">Karim Khaled</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <span class="section-label">Get in Touch</span>
+  <h2 class="section-title">We'd love to hear from you.</h2>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <p class="contact-sub">Have a question about an order, a book suggestion, or just want to say hello? Fill out the form or reach us directly.</p>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-detail-label">Address</div>
+          <div class="contact-detail-val">123 Tahrir Square, Cairo, Egypt</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-val">hello@elmaktaba.eg</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-detail-label">Phone</div>
+          <div class="contact-detail-val">+20 100 000 0000</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Your name" />
+        <input type="email" placeholder="Email address" />
+      </div>
+      <input type="text" placeholder="Subject" />
+      <textarea placeholder="Your message..."></textarea>
+      <button class="btn-submit">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">El<span>Maktaba</span></a>
+      <p class="footer-desc">Providing the best technical books to engineers and developers across Egypt and the Middle East since 2026.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" title="LinkedIn">in</a>
+        <a href="#" class="social-link" title="Twitter">𝕏</a>
+        <a href="#" class="social-link" title="Facebook">f</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#books">Books</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Categories</div>
+      <ul class="footer-links">
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">CS Fundamentals</a></li>
+        <li><a href="#">Data & AI</a></li>
+        <li><a href="#">Languages</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Support</div>
+      <ul class="footer-links">
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 ElMaktaba. All rights reserved.</span>
+    <span class="footer-copy">Privacy Policy · Terms of Service</span>
+  </div>
+</footer>
+
+</body>
+</html>

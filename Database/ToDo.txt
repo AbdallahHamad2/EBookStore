@@ -1,0 +1,3 @@
+- add an Author entity in the ERD and add it
+to the relational diagram too.
+	-> should be related to books with Many to Many relation
